@@ -35,3 +35,6 @@ The control unit and ALU currently support the following core RISC-V instruction
 * `immediate_gen.v`: Slices and sign-extends 12-bit immediate values from I, S, and B type instructions into 32-bit values.
 * `datamem.v` & `instruction_mem.v`: The primary memory arrays.
 * `program.txt`: The machine-code hex file loaded into instruction memory at runtime.
+
+  <img width="1241" height="787" alt="image" src="https://github.com/user-attachments/assets/f2bc08b2-cea2-4f14-8e38-15863beb624d" />
+
