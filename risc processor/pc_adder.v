@@ -1,0 +1,5 @@
+module pc_adder(input [31:0] pc, output [31:0] pc_next);
+
+assign pc_next=pc+4;
+
+endmodule
